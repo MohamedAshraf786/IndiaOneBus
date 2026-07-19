@@ -1,0 +1,6 @@
+{
+  "name": "IndiaOneBus",
+  "description": "A professional and user-friendly bus booking web application for India with real-time tracking, secure payment simulation, multi-language support (English, Hindi, Tamil), 24/7 support chat, and real-time departure alert push notifications.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
